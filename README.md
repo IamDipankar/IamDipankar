@@ -11,6 +11,9 @@ I love turning data into insights and ideas into working prototypes.
 
 ## 🚀 Projects
 
+### 🌍 [BDADBench](https://github.com/IamDipankar/BDADBench) (An Evaluation benchmark of multimodal large language model for autonomous driving in context of developing countries)
+Used **Qwen3.5**, **Qwen3-VL**, **vLLM**, **huggingface hub**, to evaluate the performance of mLLMs in autonomous driving scenarios in non-lane based heterogeneous traffic with adverse roadway conditions in developing countries like Bangladesh.
+
 ### 🌍 [URBANALYSIS](https://github.com/IamDipankar/nasa-space-app-web) (Geographic Data Processing for urban analysis)
 Used **Google Earth Engine**, **OSM**, and **NASA Data**, **LLM**, **FastAPI**, **Leaflet**, **Folium** to analyze NDVI, AQI, and temperature data.  
 - Conducted **spatial analysis** and created an **interactive web visualization**.
@@ -29,9 +32,10 @@ published in the **ACM Archive (NSysS ’24 Proceedings)**.
 
 ## 🧩 Skills
 
-**Programming:** Python | JavaScript | Dart (Flutter) | MATLAB  
-**Data & AI:** PyTorch, LangChain, Pandas, NumPy, Matplotlib, Scikit-learn, LangGraph  
-**Development:** Web & Android App Design, Backend Systems, Big Data Processing  
+**Programming:** Python | JavaScript | MATLAB 
+**LLM:** vLLM, llama.cpp, ollama, huggingface hub
+**Data & ML:** PyTorch, Pandas, NumPy, Matplotlib, Scikit-learn  
+**Development:** Web Design, Backend Systems, Big Data Processing  
 **OS:** Windows | Ubuntu (Linux)  
 **Cloud Platforms:** Google Cloud Platform (GCP) | Render | Koyeb | Vercel | Vast.ai  
 
@@ -39,7 +43,7 @@ published in the **ACM Archive (NSysS ’24 Proceedings)**.
 
 ## 🧪 Research & Experience
 
-- 🔬 **Undergraduate Thesis:** Decision-making process of autonomous vehicles using Python, ML-Agents, and SUMO.  
+- 🔬 **Undergraduate Thesis:** Performance Evaluation of Multimodal Large Language Models for Autonomous Driving in Non-Lane-Based Mixed Traffic Under Adverse Roadway Conditions.  
 - 🌫️ **Air Quality Research:** Analyzing sensor data for air quality assessment.  
 - 💡 **Innovation:** Innovator at *University Innovation Hub Program (UIHP)* (Funded by World Bank & Bangladesh Hi-Tech Park Authority).  
   - Built a **helmet with an integrated air purifier**.
@@ -48,6 +52,7 @@ published in the **ACM Archive (NSysS ’24 Proceedings)**.
 
 ## 🏆 Achievements
 
+- 🥈 **Silver medalist**, International Data Science Olympiad, 2025
 - 🥇 **Pre-seed Fund Winner**, University Innovation Hub Program (UIHP), RISE, BUET  
 - 🏅 **Finalist**, Honda YES Award  
 - 🏆 **Champion**, CAD Competition (2023 & 2024, Civil Fest)  
