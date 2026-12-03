@@ -11,7 +11,7 @@ I love turning data into insights and ideas into working prototypes.
 
 ## 🚀 Projects
 
-### 🌍 [BDADBench](https://github.com/IamDipankar/BDADBench) (An evaluation benchmark of multimodal large language model for autonomous driving in context of developing countries)
+### 🌍 [BDADBench](https://github.com/IamDipankar/BDADBench) (An evaluation benchmark for multimodal large language model for autonomous driving in context of developing countries)
 Used **Qwen3.5**, **Qwen3-VL**, **vLLM**, **huggingface hub**, to evaluate the performance of mLLMs in autonomous driving scenarios in non-lane based heterogeneous traffic with adverse roadway conditions in developing countries like Bangladesh.
 
 ### 🌍 [URBANALYSIS](https://github.com/IamDipankar/nasa-space-app-web) (Geographic Data Processing for urban analysis)
